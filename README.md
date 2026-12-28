@@ -41,11 +41,11 @@ Seals the film against the bottom edge of the chamber<br>
 </tr>
 </table>
 
-**Why the chamber has this handle.** A friction arm holds the chamber in place. A small metal adapter plate, cut by CNC, joins the two. The flat end of the handle is shaped to match that plate: four bolts, 25 mm apart, go through the handle into the plate. A small screw through the middle of the plate holds it on the end of the arm.
+**Why the chamber has this handle.** A friction arm holds the chamber in place. A small metal adapter plate, cut by CNC, joins the two. The flat end of the handle is shaped to match that plate: four bolts, 25 mm apart, go through the handle into the plate. The plate itself sits on a small stepped screw in the end of the arm: 3/8 inch thread in the arm, 1/4 inch thread in the plate. The middle hole of the handle leaves room for the tip of that screw.
 
-<img src="https://cantonsir.github.io/ultrasound-rig/images/chamber_handle.png" width="620" alt="The joint pulled apart, from left to right: four bolts, the flat end of the chamber handle, the small screw, the adapter plate and the friction arm">
+<img src="https://cantonsir.github.io/ultrasound-rig/images/chamber_handle.png" width="620" alt="The joint pulled apart, from left to right: four bolts, the flat end of the chamber handle, the adapter plate, the stepped screw and the friction arm">
 
-<img src="https://cantonsir.github.io/ultrasound-rig/images/arm_adapter_plate.png" width="420" alt="The adapter plate from the front: four corner holes, a middle hole with four small holes around it, and the small screw in front of it">
+<img src="https://cantonsir.github.io/ultrasound-rig/images/arm_adapter_plate.png" width="420" alt="The adapter plate from the front: four corner holes, a middle hole with four small holes around it, and the stepped screw behind it">
 
 The plate is 38 × 38 mm and about 6 mm thick. These sizes are read from photos, so measure your own arm before you cut one.
 
@@ -194,7 +194,8 @@ tools/export_stl.sh
 | Sheet for the gasket | [Neoprene rubber sheet](https://www.amazon.com/dp/B0BKQRN7S6), 1/16 inch (1.6 mm) thick |
 | Tracking | NDI Polaris camera and two Brainsight trackers |
 | Stand for the stages | C-stand with boom |
-| Arm that holds the chamber | Friction arm with a CNC-cut metal adapter plate |
+| Arm that holds the chamber | Friction arm with a 5/8 inch stud, and a CNC-cut metal adapter plate |
+| Screw between arm and plate | 3/8 to 1/4 inch thread adapter, male on both ends, without a collar in the middle |
 
 ## What is in this repository
 
