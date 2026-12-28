@@ -49,10 +49,14 @@ const PARTS = [
     d: "Joins the transducer to the rod and carries its tracker.", f: [["Size", "89 × 82 × 28 mm"], ["Fixing", "Six screws on a 76 mm circle"], ["Material", "Not recorded"]] },
   { id: "transducer", n: "Ultrasound transducer", k: "bought", m: ["transducer", "cable"], alt: "Transducer cable", c: ["#94a1ad", "#a59c86"], r: ["#a6abb0", "#7b6b38"], ex: [0, 0, 60], v: [-140, -24], lab: 1,
     d: "Sends the ultrasound down through the water into the head.", f: [["Model", "Sonic Concepts H-115"], ["Opening", "64 mm"], ["Focal length", "63.2 mm"], ["Housing", "82 mm wide, drawn 25 mm high"]] },
-  { id: "arm", n: "Friction arm", k: "bought", m: ["arm_tubes", "arm_metal", "arm_plate", "handle_bolts"], c: ["#a9b4bc", "#e3e8eb", "#c3ccd3", "#7a858f"], r: ["#26282b", "#c9ccd0", "#b9bdc1", "#232527"], ex: [44, 44, 0], v: [-60, 18], lab: 1,
-    d: "Holds the water chamber still, separate from the transducer. One wheel locks all its joints.", f: [["Fixing", "Four bolts on the chamber handle"], ["Sizes", "Read from photos"]] },
+  { id: "arm", n: "Friction arm", k: "bought", m: ["arm_tubes", "arm_metal"], c: ["#a9b4bc", "#e3e8eb"], r: ["#26282b", "#c9ccd0"], ex: [80, 0, 0], v: [-60, 18], lab: 1,
+    d: "Holds the water chamber still, separate from the transducer. One wheel locks all its joints.", f: [["Fixing", "Adapter plate on the chamber handle"], ["Sizes", "Read from photos"]] },
+  { id: "arm_adapter", n: "Arm adapter plate", k: "made", by: "Made for this rig, cut by CNC", m: ["arm_plate"], c: ["#f2b632"], r: ["#b9bdc1"], ex: [40, 0, 0], v: [40, 20], lab: 2,
+    d: "Joins the friction arm to the water chamber. The flat end of the chamber handle is shaped to match it.", f: [["Material", "Metal, cut by CNC"], ["Bolts", "Four, 25 mm apart, like the holes in the handle"], ["Sizes", "Outline and thickness read from photos"]] },
+  { id: "handle_bolts", n: "Handle bolts", k: "bought", m: ["handle_bolts"], c: ["#7a858f"], r: ["#232527"], ex: [-36, 0, 0], v: [-140, 18], lab: 1,
+    d: "Go through the chamber handle into the arm adapter plate.", f: [["Number", "Four, 25 mm apart"], ["Sizes", "Read from photos"]] },
   { id: "chamber", n: "Water chamber", k: "made", file: "water_chamber/water_chamber", m: ["chamber"], cut: ["chamber_cut", "chamber_sec"], c: ["#a5d4ee"], s: "#4f9bca", r: ["#eeece6"], ex: [0, 0, 0], v: [-128, 26], lab: 2,
-    d: "Holds the water between the transducer and the forehead.", f: [["Size", "172 × 257 × 101 mm"], ["Opening", "150 mm"], ["Rim height", "96 mm"], ["Material", "PETG"], ["Print", "0.2 mm layers, 6 walls, 50% infill"]] },
+    d: "Holds the water between the transducer and the forehead.", f: [["Size", "172 × 257 × 101 mm"], ["Opening", "150 mm"], ["Rim height", "96 mm"], ["Handle", "Flat end, 40 × 40 mm, made to fit the arm adapter plate"], ["Material", "PETG"], ["Print", "0.2 mm layers, 6 walls, 50% infill"]] },
   { id: "water", n: "Water", k: "bought", by: "Filled in for each session", m: ["water"], cut: ["water_cut", "water_sec"], c: ["#5fb2e8"], s: "#7cc3ee", r: ["#8fc4e4"], ex: [0, 0, 0], v: [-138, 20], lab: 1, o: 0.32, in: true, at: [-0.5, -58, 40],
     d: "Degassed water, drawn at 800 mL. That just covers the transducer.", f: [["Amount", "About 800 mL"], ["Filled to the rim", "About 1.4 L"]] },
   { id: "film", n: "Film", k: "bought", m: ["film"], cut: ["film_cut", "film_sec"], c: ["#f4c45f"], s: "#e79a1f", r: ["#eeece6"], ex: [0, 0, -34], v: [-138, 28], lab: 1, in: true,
@@ -105,7 +109,7 @@ const PARTS = [
 
 const STACK = ["plate", "stage_y", "stage_x", "hanger", "stage_z", "bracket", "gonio", "rotation", "rotary", "rod", "joint", "base", "transducer"];
 const SEAL = ["chamber", "water", "film", "orings", "gasket", "collar"];
-const RIG = ["grip", ...STACK, "tracker_t", "arm", ...SEAL, "mount", "tracker_h", "head", "chin"];
+const RIG = ["grip", ...STACK, "tracker_t", "arm", "arm_adapter", "handle_bolts", ...SEAL, "mount", "tracker_h", "head", "chin"];
 
 /* The tabs above the model; the page opens with the first one. v = angle, side = angle of the "Side" button if not -90,
    apart = can be taken apart, cut = starts cut open, lab = only these parts get a label, loose = meshes that may run off the edge of the picture */
@@ -155,7 +159,7 @@ const UNNAMED = [];
 /* Where the STL and SCAD files are, and the groups of printed parts further down the page */
 const REPO = "https://github.com/cantonsir/ultrasound-rig";
 const GROUPS = [
-  { n: "Hold the water", d: "A chamber on the forehead, closed by a thin film.", ids: ["chamber", "collar", "gasket"] },
+  { n: "Hold the water", d: "A chamber on the forehead, closed by a thin film.", ids: ["chamber", "collar", "gasket", "arm_adapter"] },
   { n: "Aim the transducer", d: "Brackets and adapters that join the bought stages and carry the transducer.", ids: ["plate", "hanger", "bracket", "rotary", "base"] },
   { n: "Support, track and test", d: "The aluminium frame, the head tracker mount, the test head and the holder for output measurements.", ids: ["mount", "cal_holder", "head", "frame"] }
 ];

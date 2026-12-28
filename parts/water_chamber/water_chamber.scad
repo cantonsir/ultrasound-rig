@@ -20,6 +20,8 @@ v_depth  = 4.0;
 v_height = 4.2;
 
 /* [Handle] */
+// The flat end matches the CNC-cut adapter plate on the friction arm.
+// Four bolts go through the outer holes into that plate.
 root_w       = 35;   // width where the handle meets the chamber
 handle_t     = 6;    // thickness of the plate
 stem_l       = 40;   // length of the narrow part

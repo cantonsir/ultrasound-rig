@@ -41,6 +41,10 @@ Seals the film against the bottom edge of the chamber<br>
 </tr>
 </table>
 
+**Why the chamber has this handle.** A friction arm holds the chamber in place. A small metal adapter plate, cut by CNC, joins the two. The flat end of the handle is shaped to match that plate: four bolts, 25 mm apart, go through the handle into the plate.
+
+<img src="https://cantonsir.github.io/ultrasound-rig/images/chamber_handle.png" width="620" alt="The joint pulled apart: four bolts, the flat end of the chamber handle, the adapter plate and the friction arm">
+
 ### Aim the transducer
 
 <table>
@@ -186,6 +190,7 @@ tools/export_stl.sh
 | Sheet for the gasket | [Neoprene rubber sheet](https://www.amazon.com/dp/B0BKQRN7S6), 1/16 inch (1.6 mm) thick |
 | Tracking | NDI Polaris camera and two Brainsight trackers |
 | Stand for the stages | C-stand with boom |
+| Arm that holds the chamber | Friction arm with a CNC-cut metal adapter plate |
 
 ## What is in this repository
 
