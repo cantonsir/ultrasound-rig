@@ -35,7 +35,7 @@ Clamps the film and the gasket onto the chamber<br>
 <a href="parts/water_chamber/gasket.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/gasket.png" width="250" alt="Gasket"></a><br>
 <b>Gasket</b><br>
 Seals the film against the bottom edge of the chamber<br>
-<sub>164 mm wide, 1.6 mm thick</sub><br>
+<sub>164 mm wide, 1.6 mm thick<br>Cut from neoprene sheet, or printed in TPU</sub><br>
 <a href="parts/water_chamber/gasket.stl">STL</a> &nbsp; <a href="parts/water_chamber/gasket.scad">SCAD</a>
 </td>
 </tr>
@@ -140,10 +140,11 @@ Open the [3D gallery](https://cantonsir.github.io/ultrasound-rig/). You can turn
 | Part | Material | Settings |
 |---|---|---|
 | Water chamber, collar, rotation adapter | PETG | 0.2 mm layers, 6 walls, 50% infill |
-| Gasket | TPU | 0.2 mm layers, 6 walls, 50% infill |
+| Gasket, if you print it | TPU | 0.2 mm layers, 6 walls, 50% infill |
 | Mount plate, goniometer bracket | PETG | Not recorded |
 | Hanging bracket, transducer base, hinged tracker mount, calibration holder | Not recorded | Not recorded |
 
+- **Gasket:** we cut ours from a neoprene rubber sheet, 1/16 inch (1.6 mm) thick. Cut an outer circle of 163.7 mm and an inner circle of 151 mm (diameters). Printing it in TPU is the other way.
 - **Collar:** turn it over in the slicer, wide side on the bed, so that it needs fewer supports.
 - **Hinged tracker mount:** prints in one piece with the hinges already joined. There is a 0.4 mm gap around each hinge pin.
 
@@ -182,6 +183,7 @@ tools/export_stl.sh
 | Threaded rod | 1/4 inch |
 | Film | TPU, 0.1 mm thick |
 | Two O-rings | 3 mm thick |
+| Sheet for the gasket | [Neoprene rubber sheet](https://www.amazon.com/dp/B0BKQRN7S6), 1/16 inch (1.6 mm) thick |
 | Tracking | NDI Polaris camera and two Brainsight trackers |
 | Stand for the stages | C-stand with boom |
 

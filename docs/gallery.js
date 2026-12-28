@@ -134,7 +134,7 @@
   function panel() {
     const p = part[S.sel], t = tabOf(S.tab), box = $("#detail"), rows = $("#list"); box.replaceChildren(); box.hidden = !p;
     if (p) box.append(...[el("h2", { textContent: p.n }), el("p", { className: "soft", textContent: p.by || (p.k === "made" ? "Made by us" : "Bought") }), el("p", { textContent: p.d }),
-      el("dl", {}, ...p.f.flatMap(([a, b]) => [el("dt", { textContent: a }), el("dd", { textContent: b })])), files(p), p.a ? el("p", {}, el("a", { href: amazon(p.a), textContent: "See it on Amazon", rel: "noreferrer" })) : null,
+      el("dl", {}, ...p.f.flatMap(([a, b]) => [el("dt", { textContent: a }), el("dd", { textContent: b })])), files(p), p.a ? el("p", {}, el("a", { href: amazon(p.a), textContent: p.k === "made" ? "See the material on Amazon" : "See it on Amazon", rel: "noreferrer" })) : null,
       el("div", { className: "row" }, el("button", { type: "button", textContent: S.alone ? "Show with the rest" : "Show it alone", onclick: () => t.parts.includes(p.id) || !S.alone ? pick(p.id, { alone: !S.alone }) : pick(null) }),
         S.alone ? null : el("button", { type: "button", textContent: "Hide it", onclick: () => { S.hide.push(p.id); pick(null); } }), el("button", { type: "button", textContent: "Close", onclick: () => pick(null) }))].filter(Boolean));
     rows.replaceChildren(...["made", "bought"].flatMap(k => { const ids = t.parts.filter(id => part[id].k === k); return ids.length ? [el("h3", { textContent: k === "made" ? "We made" : "Bought and other" }), el("ul", {}, ...ids.map(id => { const q = part[id], off = !shown().includes(id) && !S.alone, dot = el("i"); dot.style.background = q.c[0];

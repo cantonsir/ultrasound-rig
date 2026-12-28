@@ -1,7 +1,8 @@
 // Gasket
 // Soft ring between the film and the collar.
 //
-// Print: TPU, 0.2 mm layers, 6 walls, 50% infill. Units: mm
+// Cut from a 1/16 inch (1.6 mm) neoprene rubber sheet,
+// or print in TPU: 0.2 mm layers, 6 walls, 50% infill. Units: mm
 
 include <chamber_sizes.scad>
 

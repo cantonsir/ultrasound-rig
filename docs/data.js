@@ -60,7 +60,7 @@ const PARTS = [
   { id: "orings", n: "O-rings", k: "bought", m: ["orings"], cut: ["orings_cut", "orings_sec"], c: ["#46545f"], s: "#2f3a43", r: ["#232527"], ex: [0, 0, -56], v: [-138, 30], lab: 1, in: true, a: "B07GXDYL33",
     d: "Two rubber rings press the film into the grooves around the chamber.", f: [["Drawn", "3 mm thick"], ["Grooves", "4 mm wide, 4 and 11.5 mm above the bottom edge"]] },
   { id: "gasket", n: "Gasket", k: "made", file: "water_chamber/gasket", m: ["gasket"], cut: ["gasket_cut", "gasket_sec"], c: ["#ff8036"], s: "#dd5d10", r: ["#8b9095"], ex: [0, 0, -68], v: [-138, 34], lab: 2, in: true,
-    d: "Soft ring that seals the film against the bottom edge of the chamber.", f: [["Size", "164 mm wide, 1.6 mm thick"], ["Material", "TPU"], ["Print", "0.2 mm layers, 6 walls, 50% infill"]] },
+    d: "Soft ring that seals the film against the bottom edge of the chamber.", f: [["Size", "164 mm wide, 1.6 mm thick"], ["Material", "Neoprene rubber sheet, 1/16 inch thick"], ["Cut", "Outer circle 163.7 mm, inner circle 151 mm"], ["Or print it", "TPU, 0.2 mm layers, 6 walls, 50% infill"]], a: "B0BKQRN7S6" },
   { id: "collar", n: "Collar", k: "made", file: "water_chamber/collar", m: ["collar", "collar_screws"], cut: ["collar_cut", "collar_sec", "collar_screws_cut", "collar_screws_sec"], c: ["#1f669f", "#e3e8eb"], s: "#154a75", r: ["#26282b", "#c9b37a"], ex: [0, 0, -100], v: [-138, 30], lab: 2,
     d: "Clamps the film and the gasket onto the chamber.", f: [["Size", "185 mm wide, 31 mm high"], ["Fixing", "Eight M3 screws"], ["Material", "PETG"], ["Print", "0.2 mm layers, 6 walls, 50% infill"]] },
   { id: "mount", n: "Hinged tracker mount", k: "made", file: "head_tracker/hinged_tracker_mount", m: ["mount"], solo: ["mount_flat"], c: ["#8a66d6"], r: ["#3f9fe8"], ex: [-16, -44, -128], v: [-70, 46], lab: 2,
@@ -145,6 +145,7 @@ const BOUGHT = [
   { n: "Knee cushion", w: "Foam wedge, about 50 × 70 × 18 cm", p: "knee" },
   { n: "Mini tripod adapter", w: "GEPULY", a: "B0C8LZ2D5M", p: "joint" },
   { n: "O-rings", w: "Hold the film in its grooves", a: "B07GXDYL33", p: "orings" },
+  { n: "Neoprene rubber sheet", w: "1/16 inch thick, cut to make the gasket", a: "B0BKQRN7S6", p: "gasket" },
   { n: "Stickers", w: "For the head tracker mount", a: "B0FH5QZ61N", p: "mount" },
   { n: "Chin arm", w: "Manfrotto", p: "chin_arm" },
   { n: "Aluminium profile", w: "1.5 × 3 inch and 1.5 × 1.5 inch", p: "frame" }
