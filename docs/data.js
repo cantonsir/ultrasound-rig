@@ -149,8 +149,7 @@ const BOUGHT = [
   { n: "Chin arm", w: "Manfrotto", p: "chin_arm" },
   { n: "Aluminium profile", w: "1.5 × 3 inch and 1.5 × 1.5 inch", p: "frame" }
 ];
-/* Amazon links that still need a name */
-const UNNAMED = ["B0BP6V8W3Q", "B09B4SHPT6", "B0C21D9WQG", "B0972XB4NW", "B0CYSS1X3X", "B0FG84C353", "B0FCC62Y1Z", "B0D2NL7732", "B000G2FAKC"];
+const UNNAMED = [];
 
 /* Where the STL and SCAD files are, and the groups of printed parts further down the page */
 const REPO = "https://github.com/cantonsir/ultrasound-rig";

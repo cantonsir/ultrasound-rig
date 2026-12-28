@@ -1,6 +1,8 @@
-![Ultrasound rig: 3D-printed parts that aim ultrasound through water at the head](images/banner.png)
+[![Ultrasound rig: 3D-printed parts that aim ultrasound through water at the head](images/banner.png)](https://cantonsir.github.io/ultrasound-rig/)
 
 # Ultrasound rig
+
+**[Open the 3D gallery](https://cantonsir.github.io/ultrasound-rig/)** to turn the whole rig, take it apart and cut it open in your browser.
 
 This repository holds the 3D-printed parts of our set-up for transcranial ultrasound stimulation. Every part has two files:
 
@@ -122,11 +124,7 @@ Names in **bold** are the parts we made. The transducer hangs in the water and c
 
 ### Turn the whole model yourself
 
-The 3D gallery is a web page in the `docs` folder. GitHub shows only its code, so open it on your own computer: download this repository, run this line in its folder, then type `localhost:8000` into your browser.
-
-```bash
-python3 -m http.server --directory docs
-```
+Open the [3D gallery](https://cantonsir.github.io/ultrasound-rig/). You can turn the rig, take it apart, cut it open, and save any view as a figure.
 
 ## How the chamber stays watertight
 
@@ -196,7 +194,7 @@ ultrasound-rig/
 │   ├── transducer_mount/    plate, brackets, rotation adapter, transducer base
 │   ├── head_tracker/        hinged tracker mount
 │   └── calibration/         calibration holder
-├── docs/                    3D gallery (open it as described above)
+├── docs/                    code of the 3D gallery
 ├── images/                  pictures on this page
 ├── tools/export_stl.sh      makes every STL file again from the scripts
 ├── LICENSE
