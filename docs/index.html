@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ultrasound rig gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141618);--ink:light-dark(#1b1f22,#eceeef);--soft:light-dark(#5f676c,#a7aeb2);--line:light-dark(#e1e4e5,#33383b);--fill:light-dark(#f2f3f3,#212528);--link:light-dark(#1f4f6b,#a9cfe4);--on:light-dark(#1b1f22,#eceeef);--onink:light-dark(#fff,#141618);--hot:light-dark(#c4571b,#f0935c);
+--stage:light-dark(#f5f6f6,#1a1d1f);--stagefill:light-dark(#e7e9ea,#2b3033)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.5 Archivo,Arial,Helvetica,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,h3,p,ul,ol,dl,figure{margin:0}
+h1,h2{font-weight:500;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(32px,3.7vw,48px);line-height:1.06}
+h2{font-size:clamp(28px,3.1vw,40px);line-height:1.1}
+h3{font-size:15px;font-weight:600}
+p{max-width:62ch;text-wrap:pretty}
+a{color:var(--link);text-underline-offset:3px}
+.soft,small,figcaption{color:var(--soft)}small,figcaption{font-size:14.5px}
+.band{padding:clamp(48px,7vw,104px) max(16px,calc((100vw - 1240px)/2),3vw)}
+.scroll{overflow-x:auto;scrollbar-width:none}
+button,select,input{font:inherit;color:inherit}
+button,.go{min-height:44px;padding:9px 16px;border:0;border-radius:8px;background:var(--fill);cursor:pointer;touch-action:manipulation}
+button:hover{background:color-mix(in srgb,var(--fill),var(--ink) 9%)}
+button[aria-pressed=true],button.main{background:var(--on);color:var(--onink)}
+button.main,.go{font-weight:600}
+.go{display:inline-flex;align-items:center;text-decoration:none}
+button.link{background:none;padding:0;color:var(--link);text-decoration:underline;text-underline-offset:3px;text-align:start}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+#hero{background:var(--stage);color:var(--ink);padding:clamp(18px,2.2vw,30px) max(16px,calc((100vw - 1400px)/2),2.4vw) clamp(20px,2.4vw,32px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 32px;align-items:end}
+.top p{max-width:none;margin-top:8px;color:var(--soft)}
+.top .go{background:var(--on);color:var(--onink)}.top .go:hover{background:color-mix(in srgb,var(--on),var(--stage) 18%)}
+#tabs{display:flex;gap:26px;margin-top:18px;border-bottom:1px solid var(--line)}
+#tabs a{flex:none;padding:11px 0;color:var(--soft);text-decoration:none;font-weight:500;border-bottom:2px solid transparent}
+#tabs a:hover{color:var(--ink)}
+#tabs a[aria-current]{color:var(--ink);border-color:var(--ink)}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:20px;margin-top:4px}
+#stage{position:relative;height:clamp(420px,64vh,800px);background:var(--stage);color:var(--ink);touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:hidden;cursor:grab}
+#stage:active{cursor:grabbing}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#stage.still{height:auto;min-height:120px}
+#wait{position:absolute;inset:auto 0 50%;margin:auto;text-align:center;max-width:none;padding:16px}
+#tip{position:absolute;left:0;top:0;background:var(--on);color:var(--onink);padding:4px 10px;border-radius:6px;font-size:14px;pointer-events:none;white-space:nowrap}
+#hero button{background:var(--stagefill)}#hero button:hover{background:color-mix(in srgb,var(--stagefill),var(--ink) 9%)}
+#switches button{color:var(--soft)}#hero #switches button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+#hero #save{background:var(--on);color:var(--onink)}#hero #save:hover{background:color-mix(in srgb,var(--on),var(--stage) 18%)}
+#bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding-top:12px}
+#pull{display:flex;gap:12px;align-items:center;font-weight:500}
+input[type=range]{accent-color:var(--on);height:44px;width:170px;max-width:46vw}
+#save{margin-inline-start:auto;font-weight:600}
+#hint{color:var(--soft);font-size:14.5px;margin-top:10px;max-width:none}
+#side{max-height:clamp(420px,64vh,800px);overflow-y:auto;scrollbar-width:thin;margin-top:16px;padding:18px;border-radius:12px;background:var(--bg);color:var(--ink);display:grid;gap:16px;align-content:start}
+#detail{display:grid;gap:10px;padding-bottom:18px;border-bottom:1px solid var(--line)}#detail h2{font-size:25px}
+#hero #side button{background:var(--fill);color:var(--ink)}#hero #side button:hover{background:color-mix(in srgb,var(--fill),var(--ink) 9%)}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+#list{display:grid;gap:6px}#list ul{list-style:none;padding:0;margin-bottom:8px}
+#hero #list button{width:100%;text-align:start;background:none;display:flex;gap:10px;align-items:center;padding:6px 8px;min-height:40px}
+#hero #list button:hover{background:var(--fill)}#hero #list button[aria-pressed=true]{background:var(--on);color:var(--onink)}
+#list i{flex:none;width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgb(0 0 0/.18)}#hero #list .off{color:var(--soft)}
+
+#key{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(18px,3vw,44px);padding-block:clamp(30px,4vw,52px)}
+#key b{display:block;font-size:clamp(38px,4.6vw,60px);line-height:1;font-weight:400;letter-spacing:-.04em;white-space:nowrap}
+#key b span{font-size:.42em;letter-spacing:0;margin-inline-start:.22em}#key p{margin-top:10px;color:var(--soft)}
+
+h2+p{margin-top:14px}
+#parts{padding-top:clamp(20px,3vw,40px)}
+.group{margin-top:clamp(34px,4.4vw,60px)}.group h3{font-size:clamp(21px,2.1vw,27px);line-height:1.15;font-weight:550;letter-spacing:-.012em}.group h3+p{color:var(--soft);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 18px;margin-top:18px}
+.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.n5{grid-template-columns:repeat(6,minmax(0,1fr))}.n5 .card{grid-column:span 2}.n5 .card:nth-child(-n+2){grid-column:span 3}.n5 .card:nth-child(-n+2) canvas{aspect-ratio:16/9;object-fit:contain}
+.card{display:grid;align-content:start}
+.card>button{display:grid;gap:4px;align-content:start;text-align:start;background:none;padding:0;border-radius:12px}
+.card canvas{width:100%;height:auto;aspect-ratio:4/3;background:var(--fill);border-radius:12px;margin-bottom:10px;transition:background .15s}
+.card>button:hover canvas{background:color-mix(in srgb,var(--fill),var(--ink) 5%)}
+.card b{font-size:19px;font-weight:600;line-height:1.2}
+.files{display:flex;gap:4px 18px}.files a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+#seal{background:var(--fill)}
+canvas[data-draw]{width:100%;height:auto;display:block;color:var(--ink)}canvas[data-draw=seal]{background:var(--bg);border-radius:12px}canvas[data-draw=frame]{background:var(--bg)}
+ol.steps{padding:0;list-style:none;counter-reset:s;display:grid;gap:16px;margin-block:24px}
+ol.steps li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:4px 12px}ol.steps li::before{counter-increment:s;content:counter(s);width:32px;height:32px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-weight:550;font-size:16px}
+#wipe{--x:50%;position:relative;border-radius:12px;overflow:hidden;max-width:600px}
+#wipe img{display:block;width:100%;height:auto}#wipe img+img{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x))}
+#wipe::after{content:"";position:absolute;inset:0 auto 0 calc(var(--x) - 1.5px);width:3px;background:#fff;box-shadow:0 0 0 1px rgb(0 0 0/.25)}
+#wipe input{position:absolute;inset:0;width:100%;max-width:none;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:1;touch-action:pan-y}
+#wipe:has(:focus-visible){outline:3px solid var(--hot);outline-offset:3px}
+.facts{display:grid;gap:14px;margin-block:24px}.facts b{display:block}
+.lengths{display:grid;margin-block:24px}.lengths li{display:grid;grid-template-columns:minmax(118px,auto) minmax(0,1fr);gap:4px 18px;padding-block:13px;border-top:1px solid var(--line);align-items:baseline}.lengths b{font-size:28px;line-height:1.1;font-weight:450;letter-spacing:-.025em}
+ul.plain{list-style:none;padding:0}
+#shots{columns:4 230px;column-gap:16px;margin-top:28px}#shots figure{break-inside:avoid;margin-bottom:20px}#shots button{padding:0;background:none;display:block;width:100%;border-radius:12px;overflow:hidden}#shots img{display:block;width:100%;height:auto}#shots figcaption{margin-top:7px}
+#shopping{background:var(--fill)}
+table{border-collapse:collapse;width:100%;margin-top:26px}th,td{text-align:start;padding:6px 16px 6px 0;border-bottom:1px solid var(--line)}th{font-size:14.5px;color:var(--soft);font-weight:600}#shop a{display:inline-flex;align-items:center;min-height:44px}
+#unnamed{display:flex;flex-wrap:wrap;gap:4px 20px;padding:0;list-style:none;margin-top:8px}#unnamed a{display:inline-flex;align-items:center;min-height:44px}
+dialog{border:0;border-radius:14px;padding:24px;background:var(--bg);color:var(--ink);width:min(94vw,680px);max-height:92dvh;overflow:auto}dialog::backdrop{background:rgb(15 18 20/.65)}
+#big{width:min(94vw,900px)}#big img{display:block;max-width:100%;max-height:70dvh;width:auto;height:auto;margin:0 auto 12px;border-radius:8px}#big p{margin-bottom:14px}
+#fig form{display:grid;gap:16px}#fig h2{font-size:27px}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(172px,1fr));gap:12px 16px}.opts label{display:grid;gap:4px;font-size:15px}.sheet .view{display:none}.opts .tick{display:flex;align-items:center;gap:9px;min-height:44px}
+select{min-height:44px;font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--fill);padding:6px 10px;width:100%}input[type=checkbox]{width:20px;height:20px;accent-color:var(--on)}
+#figpic{max-width:100%;max-height:46dvh;justify-self:center;border:1px solid var(--line);background:repeating-conic-gradient(#e3e8eb 0 25%,#fff 0 50%) 0 0/18px 18px}
+@media(max-width:940px){.desk{grid-template-columns:minmax(0,1fr);gap:0}#side{max-height:none;margin-top:18px}#list{grid-template-columns:minmax(0,1fr)}#list ul{columns:2 200px}.two{grid-template-columns:minmax(0,1fr)}#stage{height:clamp(380px,58vh,640px)}}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.top .go{justify-self:start}#key{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}.n5 .card,.n5 .card:nth-child(-n+2){grid-column:auto}.n5 .card:nth-child(-n+2) canvas{aspect-ratio:4/3}#save{margin-inline-start:0;width:100%}#angles{gap:6px}#angles button{padding-inline:11px}.card b{font-size:17px}}
+@media(max-width:560px){.card .what{display:none}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:0}.stack td:empty{display:none}#shots{columns:2;column-gap:12px}.lengths li{grid-template-columns:104px minmax(0,1fr)}.lengths b{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main>
+<section id="hero" aria-label="3D model">
+  <header class="top">
+    <div>
+      <h1>Our ultrasound rig, part by part</h1>
+      <p>It aims ultrasound through water at the head. Turn the model, take it apart, cut it open, or save any view as a figure.</p>
+    </div>
+    <a id="repo" class="go">STL and SCAD files on GitHub</a>
+  </header>
+  <nav id="tabs" class="scroll" aria-label="What the model shows"></nav>
+  <div class="desk">
+    <div>
+      <div id="stage" tabindex="0" role="application" aria-label="3D model of the rig. Arrow keys turn it, plus and minus zoom, 0 fits it to the window. The list of parts does the same as pointing at the model.">
+        <canvas id="gl"></canvas><canvas id="ov"></canvas>
+        <p id="wait">Loading the 3D model… <b></b></p>
+        <div id="tip" hidden></div>
+      </div>
+      <div id="bar">
+        <label id="pull">Take apart <input type="range" id="apart" min="0" max="100" value="0"></label>
+        <div id="switches" class="row" role="group" aria-label="Show">
+          <button type="button" data-k="cut">Cut open</button><button type="button" data-k="labels">Labels</button><button type="button" data-k="head">Head</button><button type="button" data-k="water">Water</button><button type="button" data-k="bought">Bought parts</button><button type="button" data-k="real">Real colours</button>
+        </div>
+        <div id="angles" class="row" role="group" aria-label="Angle and zoom">
+          <button type="button">Reset</button><button type="button" data-v="180,0">Front</button><button type="button" data-v="-90,0">Side</button><button type="button" data-v="180,89.9">Top</button><button type="button" data-z=".8" aria-label="Zoom in">+</button><button type="button" data-z="1.25" aria-label="Zoom out">−</button>
+        </div>
+        <button type="button" id="save">Save as a figure</button>
+      </div>
+      <p id="hint">Drag to turn. Pick a part in the model or in the list. To zoom, pinch, or hold Ctrl or ⌘ and scroll.</p>
+    </div>
+    <aside id="side" aria-label="Parts in this view">
+      <div id="detail" hidden aria-live="polite"></div>
+      <div id="list"></div>
+    </aside>
+  </div>
+</section>
+
+<ul id="key" class="band" aria-label="The rig in numbers">
+  <li><b>150<span>mm</span></b><p>Opening of the water chamber</p></li>
+  <li><b>800<span>mL</span></b><p>Water, about enough to cover the transducer</p></li>
+  <li><b>0.1<span>mm</span></b><p>Film between the water and the head</p></li>
+  <li><b>6<span>ways</span></b><p>To move the transducer: three slides, two tilts and one turn</p></li>
+</ul>
+
+<section id="parts" class="band">
+  <h2>Parts we made</h2>
+  <p>Pick one to see it alone in 3D. STL is ready to print. SCAD is the script behind it, where you can change the sizes.</p>
+  <div id="made"></div>
+</section>
+
+<section id="seal" class="band">
+  <div class="two">
+    <canvas data-draw="seal" width="1200" height="900" role="img" aria-label="Cut through the bottom edge of the water chamber, showing the film, two O-rings, the gasket, the collar and one screw"></canvas>
+    <div>
+      <h2>How the chamber stays watertight</h2>
+      <p>This is a cut through the bottom edge of the chamber. The water is on the left.</p>
+      <ol class="steps">
+        <li><span>The film stretches under the opening and folds up around the outside.</span></li>
+        <li><span>Two O-rings press the film into two grooves in the wall.</span></li>
+        <li><span>The collar slides over it from below. The gasket sits between the collar and the bottom edge of the chamber.</span></li>
+        <li><span>Eight screws press into a V-shaped groove. The slope of the groove pulls the collar tight, which squeezes the gasket.</span></li>
+      </ol>
+      <button type="button" class="main" data-fig="seal">Save as a figure</button>
+    </div>
+  </div>
+</section>
+
+<section id="stand" class="band">
+  <div class="two">
+    <canvas data-draw="frame" width="1200" height="1200" role="img" aria-label="The aluminium frame with its lengths: post 110 cm, upper beam 50 cm, forward arm 44 cm, legs on the floor 41, 37 and 37 cm"></canvas>
+    <div>
+      <h2>The aluminium frame</h2>
+      <p>Lengths measured on the real frame. The joint slides up and down on the post, and the arm tilts. One handle locks each movement.</p>
+      <ul class="lengths plain">
+        <li><b>110 cm</b><span>Post. Stands on the floor and is screwed to the wall near its top.</span></li>
+        <li><b>50 cm</b><span>Upper beam. Carries the friction arm that holds the water chamber.</span></li>
+        <li><b>44 cm</b><span>Forward arm. Carries the chin arm.</span></li>
+        <li><b>41 cm</b><span>Leg into the room. Two more legs of 37 cm run along the wall.</span></li>
+      </ul>
+      <button type="button" class="main" data-fig="frame">Save as a figure</button>
+    </div>
+  </div>
+</section>
+
+<section id="match" class="band">
+  <div class="two">
+    <div id="wipe"><img src="img/rig-front.jpg" width="1125" height="1500" alt="Photo of the rig on the head phantom"><img src="img/rig-front-model.jpg" width="1125" height="1500" alt="The 3D model seen from the same spot"><input type="range" min="0" max="100" value="50" aria-label="Move between photo and model"></div>
+    <div>
+      <h2>Photo and model from the same spot</h2>
+      <p>Drag across the picture. The photo is on the left, the model on the right.</p>
+      <ul class="facts plain">
+        <li><b>Exact</b>The parts we made come from our own 3D files and scripts.</li>
+        <li><b>Measured</b>The lengths of the aluminium frame.</li>
+        <li><b>Read from photos</b>The joint and the clamps of the frame, the stands, arms, chin holder, cushions, support roll, foot pad, back rest, massage table and camera. The steel base of the back rest comes from the maker's pictures.</li>
+        <li><b>The head</b>Follows the scan. The face is replaced by a plain one, so nobody can be recognised.</li>
+        <li><b>Two heights for the chamber</b>The rim is 96 mm high in the STL file and 101 mm in the print file. The photos match 96 mm, so that is what is drawn.</li>
+        <li><b>The transducer</b>Drawn 25 mm high, as in the photos. The script says 19 mm.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="photos" class="band">
+  <h2>Photos</h2>
+  <div id="shots"></div>
+</section>
+
+<section id="shopping" class="band">
+  <h2>Parts we bought</h2>
+  <table id="shop" class="stack"><thead><tr><th>Part</th><th>Which one</th><th>Link</th></tr></thead><tbody></tbody></table>
+  <h3 style="margin-top:34px">Links that still need a name</h3>
+  <ul id="unnamed"></ul>
+</section>
+</main>
+
+<dialog id="big" aria-label="Photo"><img alt=""><p></p><div class="row"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><button type="button" id="bigpart"></button><form method="dialog"><button>Close</button></form></div></dialog>
+
+<dialog id="fig" aria-labelledby="figtitle"><form method="dialog">
+  <h2 id="figtitle">Save as a figure</h2>
+  <div class="opts">
+    <label>Width<select id="figwidth"><option value="88">88 mm, 1 column</option><option value="120">120 mm</option><option value="180" selected>180 mm, 2 columns</option></select></label>
+    <label class="view">Shape<select id="figshape"><option value="0">As on screen</option><option value="1.5">Wide</option><option value="1">Square</option><option value="0.72">Tall</option></select></label>
+    <label>Resolution<select id="figdpi"><option value="300">300 dpi</option><option value="600" selected>600 dpi</option></select></label>
+    <label>Text size<select id="figtext"><option value="6">6 pt</option><option value="7" selected>7 pt</option><option value="8">8 pt</option><option value="9">9 pt</option></select></label>
+    <label class="tick view"><input type="checkbox" id="figlabels" checked>Labels</label>
+    <label class="tick view"><input type="checkbox" id="figbar" checked>Scale bar</label>
+    <label class="tick"><input type="checkbox" id="figclear">See-through background</label>
+  </div>
+  <img id="figpic" alt="The finished figure" hidden>
+  <p id="figmsg" role="status"></p>
+  <div class="row"><button type="button" id="figgo" class="main">Draw the figure</button><button type="button" id="figsave" class="main" hidden>Save PNG</button><button>Close</button></div>
+</form></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.147.0/three.min.js"></script>
+<script src="data.js"></script>
+<script src="studio.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
