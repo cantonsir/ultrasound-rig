@@ -195,9 +195,9 @@ ultrasound-rig/
 │   ├── head_tracker/        hinged tracker mount
 │   └── calibration/         calibration holder
 ├── docs/                    code of the 3D gallery
-index.html               opens the gallery at the web address
 ├── images/                  pictures on this page
 ├── tools/export_stl.sh      makes every STL file again from the scripts
+├── index.html               opens the 3D gallery at the web address
 ├── LICENSE
 └── README.md
 ```
