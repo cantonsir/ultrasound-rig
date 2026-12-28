@@ -50,9 +50,11 @@ const PARTS = [
   { id: "transducer", n: "Ultrasound transducer", k: "bought", m: ["transducer", "cable"], alt: "Transducer cable", c: ["#94a1ad", "#a59c86"], r: ["#a6abb0", "#7b6b38"], ex: [0, 0, 60], v: [-140, -24], lab: 1,
     d: "Sends the ultrasound down through the water into the head.", f: [["Model", "Sonic Concepts H-115"], ["Opening", "64 mm"], ["Focal length", "63.2 mm"], ["Housing", "82 mm wide, drawn 25 mm high"]] },
   { id: "arm", n: "Friction arm", k: "bought", m: ["arm_tubes", "arm_metal"], c: ["#a9b4bc", "#e3e8eb"], r: ["#26282b", "#c9ccd0"], ex: [80, 0, 0], v: [-60, 18], lab: 1,
-    d: "Holds the water chamber still, separate from the transducer. One wheel locks all its joints.", f: [["Fixing", "Its stud goes into the middle hole of the adapter plate"], ["Sizes", "Read from photos"]] },
+    d: "Holds the water chamber still, separate from the transducer. One wheel locks all its joints.", f: [["Fixing", "A small screw through the middle of the adapter plate"], ["Sizes", "Read from photos"]] },
   { id: "arm_adapter", n: "Arm adapter plate", k: "made", by: "Made for this rig, cut by CNC", m: ["arm_plate"], c: ["#f2b632"], r: ["#b9bdc1"], ex: [40, 0, 0], v: [40, 20], lab: 2,
-    d: "Joins the friction arm to the water chamber. The flat end of the chamber handle is shaped to match it.", f: [["Material", "Metal, cut by CNC"], ["Corner holes", "Four, 25 mm apart, for the bolts through the handle"], ["Middle hole", "For the stud of the friction arm"], ["Sizes", "Outline and thickness read from photos"]] },
+    d: "Joins the friction arm to the water chamber. The flat end of the chamber handle is shaped to match it.", f: [["Size", "38 × 38 mm, about 6 mm thick"], ["Material", "Metal, cut by CNC"], ["Corner holes", "Four, 25 mm apart, for the bolts through the handle"], ["Middle hole", "About 7 mm, for the small screw into the end of the friction arm"], ["Small holes", "Four, about 4 mm, around the middle hole"], ["Sizes", "Read from photos"]] },
+  { id: "arm_screw", n: "Adapter screw", k: "bought", m: ["arm_screw"], c: ["#46545f"], r: ["#8b9095"], ex: [15, 0, 0], v: [-130, 18], lab: 1,
+    d: "Small screw that holds the adapter plate on the end of the friction arm. It is tightened from the front, before the chamber goes on.", f: [["Drive", "Hex socket"], ["Sizes", "Read from a photo"]] },
   { id: "handle_bolts", n: "Handle bolts", k: "bought", m: ["handle_bolts"], c: ["#7a858f"], r: ["#232527"], ex: [-36, 0, 0], v: [-140, 18], lab: 1,
     d: "Go through the chamber handle into the arm adapter plate.", f: [["Number", "Four, 25 mm apart"], ["Sizes", "Read from photos"]] },
   { id: "chamber", n: "Water chamber", k: "made", file: "water_chamber/water_chamber", m: ["chamber"], cut: ["chamber_cut", "chamber_sec"], c: ["#a5d4ee"], s: "#4f9bca", r: ["#eeece6"], ex: [0, 0, 0], v: [-128, 26], lab: 2,
@@ -109,7 +111,7 @@ const PARTS = [
 
 const STACK = ["plate", "stage_y", "stage_x", "hanger", "stage_z", "bracket", "gonio", "rotation", "rotary", "rod", "joint", "base", "transducer"];
 const SEAL = ["chamber", "water", "film", "orings", "gasket", "collar"];
-const RIG = ["grip", ...STACK, "tracker_t", "arm", "arm_adapter", "handle_bolts", ...SEAL, "mount", "tracker_h", "head", "chin"];
+const RIG = ["grip", ...STACK, "tracker_t", "arm", "arm_adapter", "arm_screw", "handle_bolts", ...SEAL, "mount", "tracker_h", "head", "chin"];
 
 /* The tabs above the model; the page opens with the first one. v = angle, side = angle of the "Side" button if not -90,
    apart = can be taken apart, cut = starts cut open, lab = only these parts get a label, loose = meshes that may run off the edge of the picture */

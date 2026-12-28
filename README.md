@@ -41,9 +41,13 @@ Seals the film against the bottom edge of the chamber<br>
 </tr>
 </table>
 
-**Why the chamber has this handle.** A friction arm holds the chamber in place. A small metal adapter plate, cut by CNC, joins the two. The flat end of the handle is shaped to match that plate: four bolts, 25 mm apart, go through the handle into the plate. The stud of the arm goes into the hole in the middle of the plate.
+**Why the chamber has this handle.** A friction arm holds the chamber in place. A small metal adapter plate, cut by CNC, joins the two. The flat end of the handle is shaped to match that plate: four bolts, 25 mm apart, go through the handle into the plate. A small screw through the middle of the plate holds it on the end of the arm.
 
-<img src="https://cantonsir.github.io/ultrasound-rig/images/chamber_handle.png" width="620" alt="The joint pulled apart: four bolts, the flat end of the chamber handle, the adapter plate with its middle hole, and the friction arm with its stud">
+<img src="https://cantonsir.github.io/ultrasound-rig/images/chamber_handle.png" width="620" alt="The joint pulled apart, from left to right: four bolts, the flat end of the chamber handle, the small screw, the adapter plate and the friction arm">
+
+<img src="https://cantonsir.github.io/ultrasound-rig/images/arm_adapter_plate.png" width="420" alt="The adapter plate from the front: four corner holes, a middle hole with four small holes around it, and the small screw in front of it">
+
+The plate is 38 × 38 mm and about 6 mm thick. These sizes are read from photos, so measure your own arm before you cut one.
 
 ### Aim the transducer
 
