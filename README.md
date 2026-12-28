@@ -1,4 +1,4 @@
-[![Ultrasound rig: 3D-printed parts that aim ultrasound through water at the head](images/banner.png)](https://cantonsir.github.io/ultrasound-rig/)
+[![Ultrasound rig: 3D-printed parts that aim ultrasound through water at the head](https://cantonsir.github.io/ultrasound-rig/images/banner.png)](https://cantonsir.github.io/ultrasound-rig/)
 
 # Ultrasound rig
 
@@ -18,21 +18,21 @@ This repository holds the 3D-printed parts of our set-up for transcranial ultras
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="parts/water_chamber/water_chamber.stl"><img src="images/parts/water_chamber.png" width="250" alt="Water chamber"></a><br>
+<a href="parts/water_chamber/water_chamber.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/water_chamber.png" width="250" alt="Water chamber"></a><br>
 <b>Water chamber</b><br>
 Holds the water between the transducer and the forehead<br>
 <sub>172 × 257 × 101 mm, opening 150 mm</sub><br>
 <a href="parts/water_chamber/water_chamber.stl">STL</a> &nbsp; <a href="parts/water_chamber/water_chamber.scad">SCAD</a>
 </td>
 <td width="33%" valign="top">
-<a href="parts/water_chamber/collar.stl"><img src="images/parts/collar.png" width="250" alt="Collar"></a><br>
+<a href="parts/water_chamber/collar.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/collar.png" width="250" alt="Collar"></a><br>
 <b>Collar</b><br>
 Clamps the film and the gasket onto the chamber<br>
 <sub>185 mm wide, 31 mm high</sub><br>
 <a href="parts/water_chamber/collar.stl">STL</a> &nbsp; <a href="parts/water_chamber/collar.scad">SCAD</a>
 </td>
 <td width="33%" valign="top">
-<a href="parts/water_chamber/gasket.stl"><img src="images/parts/gasket.png" width="250" alt="Gasket"></a><br>
+<a href="parts/water_chamber/gasket.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/gasket.png" width="250" alt="Gasket"></a><br>
 <b>Gasket</b><br>
 Seals the film against the bottom edge of the chamber<br>
 <sub>164 mm wide, 1.6 mm thick</sub><br>
@@ -46,21 +46,21 @@ Seals the film against the bottom edge of the chamber<br>
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="parts/transducer_mount/mount_plate.stl"><img src="images/parts/mount_plate.png" width="250" alt="Mount plate"></a><br>
+<a href="parts/transducer_mount/mount_plate.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/mount_plate.png" width="250" alt="Mount plate"></a><br>
 <b>Mount plate</b><br>
 Fixes the stages to the stand<br>
 <sub>45 × 40 × 12 mm</sub><br>
 <a href="parts/transducer_mount/mount_plate.stl">STL</a> &nbsp; <a href="parts/transducer_mount/mount_plate.scad">SCAD</a>
 </td>
 <td width="33%" valign="top">
-<a href="parts/transducer_mount/hanging_bracket.stl"><img src="images/parts/hanging_bracket.png" width="250" alt="Hanging bracket"></a><br>
+<a href="parts/transducer_mount/hanging_bracket.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/hanging_bracket.png" width="250" alt="Hanging bracket"></a><br>
 <b>Hanging bracket</b><br>
 Hangs the up-down stage below the two horizontal stages<br>
 <sub>109 × 70 × 40 mm</sub><br>
 <a href="parts/transducer_mount/hanging_bracket.stl">STL</a> &nbsp; <a href="parts/transducer_mount/hanging_bracket.scad">SCAD</a>
 </td>
 <td width="33%" valign="top">
-<a href="parts/transducer_mount/goniometer_bracket.stl"><img src="images/parts/goniometer_bracket.png" width="250" alt="Goniometer bracket"></a><br>
+<a href="parts/transducer_mount/goniometer_bracket.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/goniometer_bracket.png" width="250" alt="Goniometer bracket"></a><br>
 <b>Goniometer bracket</b><br>
 Carries the goniometer below the up-down stage<br>
 <sub>85 × 76 × 65 mm</sub><br>
@@ -69,14 +69,14 @@ Carries the goniometer below the up-down stage<br>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="parts/transducer_mount/rotation_adapter.stl"><img src="images/parts/rotation_adapter.png" width="250" alt="Rotation adapter"></a><br>
+<a href="parts/transducer_mount/rotation_adapter.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/rotation_adapter.png" width="250" alt="Rotation adapter"></a><br>
 <b>Rotation adapter</b><br>
 Joins the rotation stage to the threaded rod; its tab shows the angle<br>
 <sub>62 mm disc, 12 mm thick</sub><br>
 <a href="parts/transducer_mount/rotation_adapter.stl">STL</a> &nbsp; <a href="parts/transducer_mount/rotation_adapter.scad">SCAD</a>
 </td>
 <td width="33%" valign="top">
-<a href="parts/transducer_mount/transducer_base.stl"><img src="images/parts/transducer_base.png" width="250" alt="Transducer base"></a><br>
+<a href="parts/transducer_mount/transducer_base.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/transducer_base.png" width="250" alt="Transducer base"></a><br>
 <b>Transducer base</b><br>
 Joins the transducer to the rod and carries its tracker<br>
 <sub>89 × 82 × 28 mm</sub><br>
@@ -90,14 +90,14 @@ Joins the transducer to the rod and carries its tracker<br>
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="parts/head_tracker/hinged_tracker_mount.stl"><img src="images/parts/hinged_tracker_mount.png" width="250" alt="Hinged tracker mount"></a><br>
+<a href="parts/head_tracker/hinged_tracker_mount.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/hinged_tracker_mount.png" width="250" alt="Hinged tracker mount"></a><br>
 <b>Hinged tracker mount</b><br>
 Sticks to the head with three pads and holds the head tracker<br>
 <sub>103 × 49 × 9 mm</sub><br>
 <a href="parts/head_tracker/hinged_tracker_mount.stl">STL</a> &nbsp; <a href="parts/head_tracker/hinged_tracker_mount.scad">SCAD</a>
 </td>
 <td width="33%" valign="top">
-<a href="parts/calibration/calibration_holder.stl"><img src="images/parts/calibration_holder.png" width="250" alt="Calibration holder"></a><br>
+<a href="parts/calibration/calibration_holder.stl"><img src="https://cantonsir.github.io/ultrasound-rig/images/parts/calibration_holder.png" width="250" alt="Calibration holder"></a><br>
 <b>Calibration holder</b><br>
 Keeps the transducer at a fixed height while its output is measured<br>
 <sub>96 × 95 × 89 mm</sub><br>
@@ -112,15 +112,15 @@ The metal screws in the pictures are not part of the STL files.
 
 Names in **bold** are the parts we made. The transducer hangs in the water and can slide 35 mm each way in three directions, tilt 20° each way in two directions, and turn.
 
-![The rig on a test head, with the name of every part](images/rig.png)
+![The rig on a test head, with the name of every part](https://cantonsir.github.io/ultrasound-rig/images/rig.png)
 
 ### Taken apart
 
-<img src="images/rig_apart.png" width="620" alt="The same rig with its parts pulled apart from top to bottom">
+<img src="https://cantonsir.github.io/ultrasound-rig/images/rig_apart.png" width="620" alt="The same rig with its parts pulled apart from top to bottom">
 
 ### The complete set-up
 
-![The complete set-up](images/full_set_up.png)
+![The complete set-up](https://cantonsir.github.io/ultrasound-rig/images/full_set_up.png)
 
 ### Turn the whole model yourself
 
@@ -128,7 +128,7 @@ Open the [3D gallery](https://cantonsir.github.io/ultrasound-rig/). You can turn
 
 ## How the chamber stays watertight
 
-<img src="images/chamber_seal.png" width="620" alt="Cut through the bottom edge of the chamber: chamber wall, film, V-shaped groove, screw, collar, O-rings and gasket">
+<img src="https://cantonsir.github.io/ultrasound-rig/images/chamber_seal.png" width="620" alt="Cut through the bottom edge of the chamber: chamber wall, film, V-shaped groove, screw, collar, O-rings and gasket">
 
 1. The film stretches under the opening and folds up around the outside.
 2. Two O-rings press the film into two grooves in the wall.
