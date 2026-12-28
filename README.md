@@ -4,7 +4,7 @@
 
 This repository holds the 3D-printed parts of our set-up for transcranial ultrasound stimulation. Every part has two files:
 
-- **STL**, ready to print. Click one to turn it in 3D here on GitHub.
+- **STL**, ready to print. Click a picture below to turn the part in 3D here on GitHub.
 - **SCAD**, the script behind it. Open it in [OpenSCAD](https://openscad.org) to change a size.
 
 [Parts](#parts) · [How it goes together](#how-it-goes-together) · [How the chamber stays watertight](#how-the-chamber-stays-watertight) · [Printing](#printing) · [Change a size](#change-a-size) · [Other parts you need](#other-parts-you-need) · [What is in this repository](#what-is-in-this-repository)
@@ -13,28 +13,96 @@ This repository holds the 3D-printed parts of our set-up for transcranial ultras
 
 ### Hold the water
 
-| | Part | What it does | Size | Files |
-|:-:|---|---|---|---|
-| <img src="images/parts/water_chamber.png" width="200" alt="Water chamber"> | **Water chamber** | Holds the water between the transducer and the forehead | 172 × 257 × 101 mm, opening 150 mm | [STL](parts/water_chamber/water_chamber.stl) · [SCAD](parts/water_chamber/water_chamber.scad) |
-| <img src="images/parts/collar.png" width="200" alt="Collar"> | **Collar** | Clamps the film and the gasket onto the chamber | 185 mm wide, 31 mm high | [STL](parts/water_chamber/collar.stl) · [SCAD](parts/water_chamber/collar.scad) |
-| <img src="images/parts/gasket.png" width="200" alt="Gasket"> | **Gasket** | Seals the film against the bottom edge of the chamber | 164 mm wide, 1.6 mm thick | [STL](parts/water_chamber/gasket.stl) · [SCAD](parts/water_chamber/gasket.scad) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="parts/water_chamber/water_chamber.stl"><img src="images/parts/water_chamber.png" width="250" alt="Water chamber"></a><br>
+<b>Water chamber</b><br>
+Holds the water between the transducer and the forehead<br>
+<sub>172 × 257 × 101 mm, opening 150 mm</sub><br>
+<a href="parts/water_chamber/water_chamber.stl">STL</a> &nbsp; <a href="parts/water_chamber/water_chamber.scad">SCAD</a>
+</td>
+<td width="33%" valign="top">
+<a href="parts/water_chamber/collar.stl"><img src="images/parts/collar.png" width="250" alt="Collar"></a><br>
+<b>Collar</b><br>
+Clamps the film and the gasket onto the chamber<br>
+<sub>185 mm wide, 31 mm high</sub><br>
+<a href="parts/water_chamber/collar.stl">STL</a> &nbsp; <a href="parts/water_chamber/collar.scad">SCAD</a>
+</td>
+<td width="33%" valign="top">
+<a href="parts/water_chamber/gasket.stl"><img src="images/parts/gasket.png" width="250" alt="Gasket"></a><br>
+<b>Gasket</b><br>
+Seals the film against the bottom edge of the chamber<br>
+<sub>164 mm wide, 1.6 mm thick</sub><br>
+<a href="parts/water_chamber/gasket.stl">STL</a> &nbsp; <a href="parts/water_chamber/gasket.scad">SCAD</a>
+</td>
+</tr>
+</table>
 
 ### Aim the transducer
 
-| | Part | What it does | Size | Files |
-|:-:|---|---|---|---|
-| <img src="images/parts/mount_plate.png" width="200" alt="Mount plate"> | **Mount plate** | Fixes the stages to the stand | 45 × 40 × 12 mm | [STL](parts/transducer_mount/mount_plate.stl) · [SCAD](parts/transducer_mount/mount_plate.scad) |
-| <img src="images/parts/hanging_bracket.png" width="200" alt="Hanging bracket"> | **Hanging bracket** | Hangs the up-down stage below the two horizontal stages | 109 × 70 × 40 mm | [STL](parts/transducer_mount/hanging_bracket.stl) · [SCAD](parts/transducer_mount/hanging_bracket.scad) |
-| <img src="images/parts/goniometer_bracket.png" width="200" alt="Goniometer bracket"> | **Goniometer bracket** | Carries the goniometer below the up-down stage | 85 × 76 × 65 mm | [STL](parts/transducer_mount/goniometer_bracket.stl) · [SCAD](parts/transducer_mount/goniometer_bracket.scad) |
-| <img src="images/parts/rotation_adapter.png" width="200" alt="Rotation adapter"> | **Rotation adapter** | Joins the rotation stage to the threaded rod; its tab shows the angle | 62 mm disc, 12 mm thick | [STL](parts/transducer_mount/rotation_adapter.stl) · [SCAD](parts/transducer_mount/rotation_adapter.scad) |
-| <img src="images/parts/transducer_base.png" width="200" alt="Transducer base"> | **Transducer base** | Joins the transducer to the rod and carries its tracker | 89 × 82 × 28 mm | [STL](parts/transducer_mount/transducer_base.stl) · [SCAD](parts/transducer_mount/transducer_base.scad) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="parts/transducer_mount/mount_plate.stl"><img src="images/parts/mount_plate.png" width="250" alt="Mount plate"></a><br>
+<b>Mount plate</b><br>
+Fixes the stages to the stand<br>
+<sub>45 × 40 × 12 mm</sub><br>
+<a href="parts/transducer_mount/mount_plate.stl">STL</a> &nbsp; <a href="parts/transducer_mount/mount_plate.scad">SCAD</a>
+</td>
+<td width="33%" valign="top">
+<a href="parts/transducer_mount/hanging_bracket.stl"><img src="images/parts/hanging_bracket.png" width="250" alt="Hanging bracket"></a><br>
+<b>Hanging bracket</b><br>
+Hangs the up-down stage below the two horizontal stages<br>
+<sub>109 × 70 × 40 mm</sub><br>
+<a href="parts/transducer_mount/hanging_bracket.stl">STL</a> &nbsp; <a href="parts/transducer_mount/hanging_bracket.scad">SCAD</a>
+</td>
+<td width="33%" valign="top">
+<a href="parts/transducer_mount/goniometer_bracket.stl"><img src="images/parts/goniometer_bracket.png" width="250" alt="Goniometer bracket"></a><br>
+<b>Goniometer bracket</b><br>
+Carries the goniometer below the up-down stage<br>
+<sub>85 × 76 × 65 mm</sub><br>
+<a href="parts/transducer_mount/goniometer_bracket.stl">STL</a> &nbsp; <a href="parts/transducer_mount/goniometer_bracket.scad">SCAD</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="parts/transducer_mount/rotation_adapter.stl"><img src="images/parts/rotation_adapter.png" width="250" alt="Rotation adapter"></a><br>
+<b>Rotation adapter</b><br>
+Joins the rotation stage to the threaded rod; its tab shows the angle<br>
+<sub>62 mm disc, 12 mm thick</sub><br>
+<a href="parts/transducer_mount/rotation_adapter.stl">STL</a> &nbsp; <a href="parts/transducer_mount/rotation_adapter.scad">SCAD</a>
+</td>
+<td width="33%" valign="top">
+<a href="parts/transducer_mount/transducer_base.stl"><img src="images/parts/transducer_base.png" width="250" alt="Transducer base"></a><br>
+<b>Transducer base</b><br>
+Joins the transducer to the rod and carries its tracker<br>
+<sub>89 × 82 × 28 mm</sub><br>
+<a href="parts/transducer_mount/transducer_base.stl">STL</a> &nbsp; <a href="parts/transducer_mount/transducer_base.scad">SCAD</a>
+</td>
+</tr>
+</table>
 
 ### Track and calibrate
 
-| | Part | What it does | Size | Files |
-|:-:|---|---|---|---|
-| <img src="images/parts/hinged_tracker_mount.png" width="200" alt="Hinged tracker mount"> | **Hinged tracker mount** | Sticks to the head with three pads and holds the head tracker | 103 × 49 × 9 mm | [STL](parts/head_tracker/hinged_tracker_mount.stl) · [SCAD](parts/head_tracker/hinged_tracker_mount.scad) |
-| <img src="images/parts/calibration_holder.png" width="200" alt="Calibration holder"> | **Calibration holder** | Keeps the transducer at a fixed height while its output is measured | 96 × 95 × 89 mm | [STL](parts/calibration/calibration_holder.stl) · [SCAD](parts/calibration/calibration_holder.scad) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="parts/head_tracker/hinged_tracker_mount.stl"><img src="images/parts/hinged_tracker_mount.png" width="250" alt="Hinged tracker mount"></a><br>
+<b>Hinged tracker mount</b><br>
+Sticks to the head with three pads and holds the head tracker<br>
+<sub>103 × 49 × 9 mm</sub><br>
+<a href="parts/head_tracker/hinged_tracker_mount.stl">STL</a> &nbsp; <a href="parts/head_tracker/hinged_tracker_mount.scad">SCAD</a>
+</td>
+<td width="33%" valign="top">
+<a href="parts/calibration/calibration_holder.stl"><img src="images/parts/calibration_holder.png" width="250" alt="Calibration holder"></a><br>
+<b>Calibration holder</b><br>
+Keeps the transducer at a fixed height while its output is measured<br>
+<sub>96 × 95 × 89 mm</sub><br>
+<a href="parts/calibration/calibration_holder.stl">STL</a> &nbsp; <a href="parts/calibration/calibration_holder.scad">SCAD</a>
+</td>
+</tr>
+</table>
 
 The metal screws in the pictures are not part of the STL files.
 
@@ -44,23 +112,17 @@ Names in **bold** are the parts we made. The transducer hangs in the water and c
 
 ![The rig on a test head, with the name of every part](images/rig.png)
 
-<details>
-<summary><b>See it taken apart</b></summary>
-<br>
+### Taken apart
 
-![The same rig with its parts pulled apart from top to bottom](images/rig_apart.png)
+<img src="images/rig_apart.png" width="620" alt="The same rig with its parts pulled apart from top to bottom">
 
-</details>
-
-<details>
-<summary><b>See the complete set-up with the bed, the stands and the camera</b></summary>
-<br>
+### The complete set-up
 
 ![The complete set-up](images/full_set_up.png)
 
-</details>
+### Turn the whole model yourself
 
-You can also turn the whole model yourself. Download this repository, run the line below in its folder, and open <http://localhost:8000>:
+The 3D gallery is a web page in the `docs` folder. GitHub shows only its code, so open it on your own computer: download this repository, run this line in its folder, then type `localhost:8000` into your browser.
 
 ```bash
 python3 -m http.server --directory docs
@@ -134,7 +196,7 @@ ultrasound-rig/
 │   ├── transducer_mount/    plate, brackets, rotation adapter, transducer base
 │   ├── head_tracker/        hinged tracker mount
 │   └── calibration/         calibration holder
-├── docs/                    3D gallery of the whole set-up
+├── docs/                    3D gallery (open it as described above)
 ├── images/                  pictures on this page
 ├── tools/export_stl.sh      makes every STL file again from the scripts
 ├── LICENSE
